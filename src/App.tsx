@@ -14,10 +14,10 @@ interface StepConfig {
 }
 
 const steps: StepConfig[] = [
-  { id: 1, title: '練習開始', description: 'アイスブレイク' },
-  { id: 2, title: 'ブレストレーニング', description: '呼吸を整える' },
-  { id: 3, title: 'カデンツ練習', description: '和音を確認' },
-  { id: 4, title: '練習終了', description: '成果を記録' },
+  { id: 1, title: '練習開始', description: 'まずはアイスブレイク' },
+  { id: 2, title: 'ブレストレーニング', description: '呼吸を合わせましょう' },
+  { id: 3, title: 'カデンツ', description: '和音を確認しましょう' },
+  { id: 4, title: '練習終了', description: '成果を記録しましょう' },
 ];
 
 function App() {
@@ -44,10 +44,10 @@ function App() {
         <header className="bg-white shadow-sm sticky top-0 z-50">
           <div className="px-4 py-4">
             <h1 className="text-2xl font-bold text-gray-800">
-              アカペラ練習アシスタント
+              Aca-Practice
             </h1>
             <p className="text-sm text-gray-500 mt-1">
-              今日も良い響きを目指して
+              アカペラ練習支援
             </p>
           </div>
         </header>
